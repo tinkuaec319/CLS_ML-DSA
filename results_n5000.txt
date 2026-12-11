@@ -1,0 +1,27 @@
+liboqs 0.18.0-dev
+== ML-DSA-44 [full upk]  |pk|=1312 |sk|=2560 |sig|=2420
+  sizes: IBS Sigma=6152 | CLS sigma=4840 upk=5044 sigma+upk=9884 usk=5120
+  median us (n=5000): MLDSA KeyGen 28.8 Sign 79.9 Verify 19.2 | IBS Extract 74.2 Sign 55.0 Verify 41.2 | CLS SetSecret+PoP 83.8 PartialKey 107.6 SetKeys 146.1 Sign 163.2 Verify 100.8 Verify(cached) 82.1 ValidateUPK 24.4
+CSV,ML-DSA-44,0,1312,2560,2420,6152,4840,5044,9884,5120,28.8,79.9,19.2,74.2,55.0,41.2,83.8,107.6,146.1,163.2,100.8,82.1,24.4,1,1
+== ML-DSA-65 [full upk]  |pk|=1952 |sk|=4032 |sig|=3309
+  sizes: IBS Sigma=8570 | CLS sigma=6618 upk=7213 sigma+upk=13831 usk=8064
+  median us (n=5000): MLDSA KeyGen 30.3 Sign 87.4 Verify 31.5 | IBS Extract 126.5 Sign 94.0 Verify 105.9 | CLS SetSecret+PoP 131.4 PartialKey 173.7 SetKeys 214.6 Sign 242.2 Verify 180.9 Verify(cached) 102.8 ValidateUPK 39.1
+CSV,ML-DSA-65,0,1952,4032,3309,8570,6618,7213,13831,8064,30.3,87.4,31.5,126.5,94.0,105.9,131.4,173.7,214.6,242.2,180.9,102.8,39.1,1,1
+== ML-DSA-87 [full upk]  |pk|=2592 |sk|=4896 |sig|=4627
+  sizes: IBS Sigma=11846 | CLS sigma=9254 upk=9811 sigma+upk=19065 usk=9792
+  median us (n=5000): MLDSA KeyGen 45.8 Sign 104.9 Verify 45.7 | IBS Extract 159.9 Sign 105.1 Verify 97.2 | CLS SetSecret+PoP 159.4 PartialKey 239.8 SetKeys 286.6 Sign 276.1 Verify 197.9 Verify(cached) 140.1 ValidateUPK 55.9
+CSV,ML-DSA-87,0,2592,4896,4627,11846,9254,9811,19065,9792,45.8,104.9,45.7,159.9,105.1,97.2,159.4,239.8,286.6,276.1,197.9,140.1,55.9,1,1
+== ML-DSA-44 [hashed upk]  |pk|=1312 |sk|=2560 |sig|=2420
+  sizes: IBS Sigma=6152 | CLS sigma=4840 upk=5044 sigma+upk=9884 usk=5120
+  median us (n=5000): MLDSA KeyGen 17.8 Sign 58.9 Verify 19.3 | IBS Extract 100.3 Sign 63.0 Verify 45.1 | CLS SetSecret+PoP 84.8 PartialKey 108.8 SetKeys 117.3 Sign 127.2 Verify 68.1 Verify(cached) 43.7 ValidateUPK 24.4
+CSV,ML-DSA-44,1,1312,2560,2420,6152,4840,5044,9884,5120,17.8,58.9,19.3,100.3,63.0,45.1,84.8,108.8,117.3,127.2,68.1,43.7,24.4,1,1
+== ML-DSA-65 [hashed upk]  |pk|=1952 |sk|=4032 |sig|=3309
+  sizes: IBS Sigma=8570 | CLS sigma=6618 upk=7213 sigma+upk=13831 usk=8064
+  median us (n=5000): MLDSA KeyGen 30.7 Sign 92.2 Verify 31.5 | IBS Extract 124.8 Sign 95.9 Verify 67.2 | CLS SetSecret+PoP 125.8 PartialKey 172.1 SetKeys 203.2 Sign 219.2 Verify 110.3 Verify(cached) 70.2 ValidateUPK 39.1
+CSV,ML-DSA-65,1,1952,4032,3309,8570,6618,7213,13831,8064,30.7,92.2,31.5,124.8,95.9,67.2,125.8,172.1,203.2,219.2,110.3,70.2,39.1,1,1
+== ML-DSA-87 [hashed upk]  |pk|=2592 |sk|=4896 |sig|=4627
+  sizes: IBS Sigma=11846 | CLS sigma=9254 upk=9811 sigma+upk=19065 usk=9792
+  median us (n=5000): MLDSA KeyGen 45.7 Sign 116.2 Verify 45.7 | IBS Extract 158.4 Sign 102.9 Verify 97.8 | CLS SetSecret+PoP 175.5 PartialKey 215.8 SetKeys 266.0 Sign 315.1 Verify 180.7 Verify(cached) 102.5 ValidateUPK 56.6
+CSV,ML-DSA-87,1,2592,4896,4627,11846,9254,9811,19065,9792,45.7,116.2,45.7,158.4,102.9,97.8,175.5,215.8,266.0,315.1,180.7,102.5,56.6,1,1
+
+ALL CHECKS PASSED: 120 checks passed, 0 failed

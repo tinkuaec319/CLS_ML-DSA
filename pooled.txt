@@ -1,0 +1,4 @@
+POOLED (median over all runs) for mode-independent ops:
+ML-DSA-44 {'kg': 18, 'sg': 55, 'vf': 19, 'ibs_ex': 78, 'ibs_sg': 56, 'ibs_vf': 41, 'cls_ssv': 76, 'cls_ppk': 103, 'cls_setk': 126, 'cls_val': 24, 'cls_sg_0': 163, 'cls_vf_0': 98, 'cls_vf_cached_0': 65, 'cls_sg_1': 141, 'cls_vf_1': 68, 'cls_vf_cached_1': 44}
+ML-DSA-65 {'kg': 30, 'sg': 92, 'vf': 31, 'ibs_ex': 128, 'ibs_sg': 91, 'ibs_vf': 66, 'cls_ssv': 126, 'cls_ppk': 175, 'cls_setk': 206, 'cls_val': 38, 'cls_sg_0': 252, 'cls_vf_0': 139, 'cls_vf_cached_0': 99, 'cls_sg_1': 257, 'cls_vf_1': 111, 'cls_vf_cached_1': 69}
+ML-DSA-87 {'kg': 46, 'sg': 111, 'vf': 46, 'ibs_ex': 165, 'ibs_sg': 105, 'ibs_vf': 97, 'cls_ssv': 162, 'cls_ppk': 218, 'cls_setk': 256, 'cls_val': 56, 'cls_sg_0': 285, 'cls_vf_0': 199, 'cls_vf_cached_0': 141, 'cls_sg_1': 238, 'cls_vf_1': 190, 'cls_vf_cached_1': 104}
